@@ -1,0 +1,11 @@
+@AngularWithASP.Server_HostAddress = http://localhost:5247
+
+GET {{AngularWithASP.Server_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{AngularWithASP.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
